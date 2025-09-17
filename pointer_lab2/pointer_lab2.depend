@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1757325891 source:c:\users\cb.sc.u4cse24753\desktop\pointer_lab2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
